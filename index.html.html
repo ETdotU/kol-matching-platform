@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KOL Matching Platform</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script><style>
+        @import url('https://fonts.googleapis.com/css2?family=Helvetica Neue:wght@300;400;500;700&display=swap');
+        body {width: 1280px; height: 720px; overflow: hidden; font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            
+        }
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(255,113,91,0.9) 0%, rgba(255,183,77,0.8) 100%);
+        }
+        .network-lines {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0.3;
+            z-index: 1;
+        }
+        .content-wrapper {
+            z-index: 2;
+        }
+        .title-text {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .subtitle-text {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.inset-0{inset:0px}.bottom-10{bottom:2.5rem}.right-10{right:2.5rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mr-2{margin-right:0.5rem}.flex{display:flex}.h-1{height:0.25rem}.h-full{height:100%}.w-24{width:6rem}.w-full{width:100%}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.space-x-12 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(3rem * var(--tw-space-x-reverse));margin-left:calc(3rem * calc(1 - var(--tw-space-x-reverse)))}.rounded-full{border-radius:9999px}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-opacity-20{--tw-bg-opacity:0.2}.bg-opacity-70{--tw-bg-opacity:0.7}.object-cover{object-fit:cover}.p-4{padding:1rem}.px-16{padding-left:4rem;padding-right:4rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.tracking-tight{letter-spacing:-0.025em}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}</style></head>
+<body class="">
+<div class="slide bg-gray-900" style=" overflow: hidden;">
+<!-- Background Image -->
+<img alt="Hong Kong Skyline" class="absolute inset-0 w-full h-full object-cover" src="https://picture-search.skywork.ai/aippt/image/sheet/e60a052f3feddb7fe079e554b311d47a.jpg"/>
+<!-- Gradient Overlay -->
+<div class="gradient-overlay absolute inset-0"></div>
+<!-- Network Visualization -->
+<div class="network-lines">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<line stroke="#fff" stroke-width="1" x1="200" x2="600" y1="150" y2="300"></line>
+<line stroke="#fff" stroke-width="1" x1="200" x2="400" y1="150" y2="450"></line>
+<line stroke="#fff" stroke-width="1" x1="600" x2="1000" y1="300" y2="200"></line>
+<line stroke="#fff" stroke-width="1" x1="600" x2="800" y1="300" y2="500"></line>
+<line stroke="#fff" stroke-width="1" x1="400" x2="800" y1="450" y2="500"></line>
+<line stroke="#fff" stroke-width="1" x1="400" x2="300" y1="450" y2="150"></line>
+<line stroke="#fff" stroke-width="1" x1="1000" x2="1100" y1="200" y2="400"></line>
+<line stroke="#fff" stroke-width="1" x1="800" x2="1100" y1="500" y2="400"></line>
+<circle cx="200" cy="150" fill="#4299e1" r="8"></circle>
+<circle cx="600" cy="300" fill="#48bb78" r="12"></circle>
+<circle cx="400" cy="450" fill="#ed8936" r="8"></circle>
+<circle cx="1000" cy="200" fill="#9f7aea" r="10"></circle>
+<circle cx="800" cy="500" fill="#f56565" r="12"></circle>
+<circle cx="300" cy="150" fill="#4299e1" r="6"></circle>
+<circle cx="1100" cy="400" fill="#48bb78" r="8"></circle>
+</svg>
+</div>
+<!-- Content -->
+<div class="content-wrapper absolute inset-0 flex flex-col items-center justify-center px-16">
+<!-- Icons -->
+<div class="flex justify-center mb-6 space-x-12">
+<div class="bg-white bg-opacity-20 rounded-full p-4">
+<i class="fas fa-building text-white text-4xl"></i>
+</div>
+<div class="bg-white bg-opacity-20 rounded-full p-4">
+<i class="fas fa-brain text-white text-4xl"></i>
+</div>
+<div class="bg-white bg-opacity-20 rounded-full p-4">
+<i class="fas fa-users text-white text-4xl"></i>
+</div>
+</div>
+<!-- Title -->
+<h1 class="title-text text-6xl font-bold text-white text-center mb-4 tracking-tight">KOL Matching Platform</h1>
+<!-- Subtitle -->
+<h2 class="subtitle-text text-3xl font-medium text-white text-center mb-12">AI-Powered Matchmaking for SMBs and KOLs in Hong Kong</h2>
+<!-- Divider -->
+<div class="w-24 h-1 bg-white bg-opacity-70 mb-10"></div>
+<!-- Team &amp; Hackathon Info -->
+<div class="flex flex-col items-center">
+<p class="text-white text-xl mb-2" data-sk-edited="">Team: ANEA</p>
+<p class="text-white text-xl">Hackathon: AWS Hackathon 2025</p>
+</div>
+<!-- GitHub Link -->
+<div class="absolute bottom-10 right-10 flex items-center">
+<i class="fab fa-github text-white text-2xl mr-2"></i>
+<p class="text-white text-lg" data-sk-edited="">GitHub: https://github.com/neoalienson/anea</p>
+</div>
+</div>
+</div>
+
+</body></html>

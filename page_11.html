@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KOL Matching Platform - Demo Highlights</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script><style>
+        @import url('https://fonts.googleapis.com/css2?family=Helvetica Neue:wght@300;400;500;700&display=swap');
+        body {width: 1280px; min-height: 1392px; overflow: hidden; font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;}
+        .slide {
+            width: 1280px;
+            min-height: 1392px;
+            position: relative;
+            
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, rgba(255,113,91,0.9) 0%, rgba(255,183,77,0.8) 100%);
+        }
+        .feature-card {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .demo-ui {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .ui-element {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+        }
+        .qr-code {
+            border: 10px solid white;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 100px;
+            background-color: white;
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide gradient-bg flex flex-col" style=" overflow: hidden;">
+<!-- Header -->
+<div class="h-24 bg-gray-900 bg-opacity-30 flex items-center px-12">
+<h1 class="text-4xl font-bold text-white">KOL Matching Platform</h1>
+<div class="ml-auto text-xl text-white">11/12</div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col px-12 py-8">
+<!-- Title -->
+<div class="text-center mb-8">
+<h2 class="text-5xl font-bold text-white">Demo Highlights</h2>
+<p class="text-xl mt-2 text-white opacity-80">Experience our platform&#39;s core functionality</p>
+</div>
+<!-- Demo Features -->
+<div class="grid grid-cols-2 gap-8 mb-8">
+<!-- Login &amp; Profile Creation -->
+<div class="feature-card bg-white bg-opacity-10 p-6 rounded-xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-teal-500 flex items-center justify-center">
+<i class="fas fa-user-plus text-white text-2xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white ml-4">Login &amp; Profile Creation</h3>
+</div>
+<p class="text-white opacity-80 mb-4">Streamlined signup process with role selection (SMB/KOL) and test accounts available (e.g., techcorp@example.com).</p>
+<div class="demo-ui p-4 flex flex-col space-y-3">
+<div class="ui-element h-8 w-3/4"></div>
+<div class="ui-element h-8 w-full"></div>
+<div class="flex space-x-2">
+<div class="ui-element h-8 w-1/2"></div>
+<div class="ui-element h-8 w-1/2"></div>
+</div>
+<div class="ui-element h-10 w-1/3 ml-auto"></div>
+</div>
+</div>
+<!-- AI Matching -->
+<div class="feature-card bg-white bg-opacity-10 p-6 rounded-xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center">
+<i class="fas fa-brain text-white text-2xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white ml-4">AI-Powered Matching</h3>
+</div>
+<p class="text-white opacity-80 mb-4">Sub-24-hour AI + rule-based matches with performance prediction and industry alignment.</p>
+<div class="demo-ui p-4 flex flex-col space-y-3">
+<div class="flex space-x-2">
+<div class="ui-element h-20 w-1/3 flex items-center justify-center">
+<i class="fas fa-store text-white opacity-60 text-3xl"></i>
+</div>
+<div class="ui-element h-20 w-1/3 flex items-center justify-center">
+<i class="fas fa-arrow-right text-white opacity-60 text-3xl"></i>
+</div>
+<div class="ui-element h-20 w-1/3 flex items-center justify-center">
+<i class="fas fa-user-tie text-white opacity-60 text-3xl"></i>
+</div>
+</div>
+<div class="ui-element h-8 w-full"></div>
+<div class="ui-element h-10 w-2/3 mx-auto"></div>
+</div>
+</div>
+<!-- Analytics Dashboard -->
+<div class="feature-card bg-white bg-opacity-10 p-6 rounded-xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center">
+<i class="fas fa-chart-line text-white text-2xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white ml-4">Analytics Dashboard</h3>
+</div>
+<p class="text-white opacity-80 mb-4">Real-time campaign performance metrics and ROI tracking with Recharts visualization.</p>
+<div class="demo-ui p-4">
+<div class="grid grid-cols-3 gap-3 mb-3">
+<div class="ui-element h-16"></div>
+<div class="ui-element h-16"></div>
+<div class="ui-element h-16"></div>
+</div>
+<div class="ui-element h-40 w-full flex items-center justify-center">
+<i class="fas fa-chart-bar text-white opacity-60 text-5xl"></i>
+</div>
+</div>
+</div>
+<!-- Payment Integration -->
+<div class="feature-card bg-white bg-opacity-10 p-6 rounded-xl">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-green-600 flex items-center justify-center">
+<i class="fas fa-credit-card text-white text-2xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white ml-4">Stripe Payment</h3>
+</div>
+<p class="text-white opacity-80 mb-4">Secure payment processing with subscription and commission models integrated.</p>
+<div class="demo-ui p-4 flex flex-col space-y-3">
+<div class="ui-element h-8 w-full"></div>
+<div class="flex space-x-2">
+<div class="ui-element h-10 w-2/3"></div>
+<div class="ui-element h-10 w-1/3"></div>
+</div>
+<div class="ui-element h-10 w-1/2 ml-auto"></div>
+</div>
+</div>
+</div>
+<!-- Demo Links -->
+<div class="flex justify-center items-center space-x-16 mt-auto">
+<div class="text-center">
+<div class="qr-code mx-auto mb-2">
+<i class="fas fa-qrcode text-gray-800 text-4xl"></i>
+</div>
+<div class="text-white font-bold">3-Min Demo Video</div>
+<div class="text-white opacity-80 text-sm">[Insert Link]</div>
+</div>
+<div class="text-center">
+<div class="qr-code mx-auto mb-2">
+<i class="fab fa-github text-gray-800 text-4xl"></i>
+</div>
+<div class="text-white font-bold">Source Code</div>
+<div class="text-white opacity-80 text-sm">GitHub Repo</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="h-16 bg-gray-900 bg-opacity-30 flex items-center px-12">
+<div class="text-sm text-white opacity-80">AWS Hackathon 2025</div>
+<div class="ml-auto text-sm text-white opacity-80">
+<i class="fas fa-laptop-code mr-2"></i>
+<span>Fully functional prototype with test accounts available</span>
+</div>
+</div>
+</div>
+
+</body></html>
